@@ -1,2 +1,3 @@
-# seltner-family-tree
-Interactive Seltner / Szeltner / Söldner one-name family tree (living people name-only)
+# Seltner one-name family tree
+
+Interactive tree (Cytoscape.js). Open `index.html`. Possibly-living people are shown by name only.
